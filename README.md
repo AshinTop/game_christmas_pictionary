@@ -1,5 +1,7 @@
 # Christmas Pictionary | Draw and Guess at a Holiday Party
 
+**Embed URL:** [https://crazy3d.org/embed/christmas-pictionary/](https://crazy3d.org/embed/christmas-pictionary/). Use this URL as the iframe source.
+
 ![Christmas Pictionary game preview](https://crazy3d.org/images/h/christmas_pictionary_screenshot.png)
 
 **[Play Christmas Pictionary on Crazy3D](https://crazy3d.org/christmas-pictionary)** · [中文介绍](#中文介绍) · [Christmas Movie Emoji Quiz](https://crazy3d.org/christmas-movie-emoji)
@@ -62,7 +64,7 @@ https://crazy3d.org/christmas-pictionary
 
 The game itself is hosted separately for iframe use:
 
-`https://christmas-pictionary.crazy3d.org/`
+`https://crazy3d.org/embed/christmas-pictionary/`
 
 Keep the player-page URL for recommendations and the subdomain for game loading. The preview image above remains an image-resource URL, not a game-page link.
 
